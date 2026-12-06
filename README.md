@@ -1,2 +1,2 @@
 # tetraflux
-Four seamless layers of Minecraft server security.
+Powerful anti-cheat with a convenient moderation panel for Minecraft servers
